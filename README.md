@@ -1,8 +1,7 @@
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:8B5CF6&height=200&section=header&text=Jean%20Mwepu&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineering%20Student&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=650&lines=Étudiant+en+Génie+Logiciel;Software+Engineering+Student;Web+%C2%B7+Mobile+%C2%B7+Desktop+Development;Building+useful+digital+solutions" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=650&lines=%C3%89tudiant+en+G%C3%A9nie+Logiciel;Software+Engineering+Student;Web+%C2%B7+Mobile+%C2%B7+Desktop+Development;Building+useful+digital+solutions" />
 </p>
 
 <p align="center">
